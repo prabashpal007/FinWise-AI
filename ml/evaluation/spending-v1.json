@@ -1,0 +1,35 @@
+{
+  "version": "spending-v1",
+  "seed": 47,
+  "source": "synthetic pipeline validation only",
+  "forecast": {
+    "method": "random forest",
+    "next_day_minor": 1280,
+    "observed_days": 100,
+    "historical_error_band_minor": [
+      0,
+      4081
+    ],
+    "test_days": 19,
+    "metrics": {
+      "7-day mean": {
+        "mae_minor": 1190.44,
+        "rmse_minor": 1883.9
+      },
+      "linear regression": {
+        "mae_minor": 1038.06,
+        "rmse_minor": 1880.8
+      },
+      "random forest": {
+        "mae_minor": 837.57,
+        "rmse_minor": 1760.81
+      }
+    }
+  },
+  "alert_evaluation": {
+    "scored_records": 20,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  }
+}

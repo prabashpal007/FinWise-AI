@@ -1,0 +1,39 @@
+{
+  "name": "finwise-student",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "lint": "eslint src",
+    "test": "vitest run tests/unit.test.ts",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@radix-ui/react-slot": "1.2.3",
+    "@supabase/supabase-js": "2.50.0",
+    "@tanstack/react-query": "5.80.7",
+    "class-variance-authority": "0.7.1",
+    "framer-motion": "^14.14.0",
+    "lucide-react": "0.511.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.30.1",
+    "recharts": "2.15.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.55.1",
+    "@types/react": "18.3.23",
+    "@types/react-dom": "18.3.7",
+    "@vitejs/plugin-react": "4.5.1",
+    "autoprefixer": "10.4.21",
+    "eslint": "9.28.0",
+    "postcss": "8.5.4",
+    "tailwindcss": "3.4.17",
+    "typescript": "5.8.3",
+    "typescript-eslint": "8.33.1",
+    "vite": "6.3.6",
+    "vitest": "3.2.4"
+  }
+}

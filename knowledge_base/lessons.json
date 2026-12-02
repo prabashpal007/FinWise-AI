@@ -1,0 +1,47 @@
+[
+  {
+    "id": "needs",
+    "title": "Needs and wants",
+    "keywords": "need want essential zaroorat चाह जरूरत ज़रूरत आवश्यकता",
+    "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/",
+    "en": "Mark essentials first, such as your ride home. Then decide which optional item matters most to you.",
+    "hi": "पहले ज़रूरी खर्च लिखो, जैसे घर वापस जाने का किराया। फिर तय करो कौन सी इच्छा सबसे अहम है।",
+    "hinglish": "Pehle zaroori kharche likho, jaise ghar jaane ka fare. Phir ek want choose karo jo tumhare liye important hai."
+  },
+  {
+    "id": "interest",
+    "title": "Compound interest",
+    "keywords": "compound interest ब्याज chakravriddhi",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/compound-interest",
+    "en": "Compound interest earns interest on earlier interest too. In a fictional account, ₹100 growing at 10% each year becomes ₹110 after one year and ₹121 after two.",
+    "hi": "चक्रवृद्धि ब्याज में पुराने ब्याज पर भी ब्याज मिलता है। काल्पनिक खाते में सालाना 10% पर ₹100 एक साल बाद ₹110 और दो साल बाद ₹121 होते हैं।",
+    "hinglish": "Compound interest mein purane interest par bhi interest milta hai. Fictional account mein 10% yearly par ₹100 ek saal mein ₹110 aur do saal mein ₹121 bante hain."
+  },
+  {
+    "id": "goals",
+    "title": "Planning a savings goal",
+    "keywords": "save saving savings target goal bachana bachat बचत बचाना",
+    "url": "https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/teen-young-adult/explore-planning/",
+    "en": "Pick a target and a date. Divide the amount still needed by the weeks left. If that weekly amount crowds out essentials, try a later date.",
+    "hi": "लक्ष्य और तारीख चुनो। बाकी रकम को बचे हफ्तों से बाँटो। ज़रूरी खर्चों के लिए पैसे कम पड़ें तो तारीख आगे बढ़ाओ।",
+    "hinglish": "Target aur date choose karo. Baaki amount ko bache hue weeks se divide karo. Essentials ke liye kam pade toh date aage badhao."
+  },
+  {
+    "id": "purchase",
+    "title": "Thinking through a purchase",
+    "keywords": "buy purchase afford headphones kharid खरीद खरीदना",
+    "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/learn/financial-knowledge-decision-making-skills/",
+    "en": "Write down the price and set aside transport and meal costs until your next allowance. Try the purchase advisor to check how much would remain.",
+    "hi": "कीमत लिखो और अगली पॉकेट मनी तक का किराया और खाने का खर्च अलग रखो। खरीद सलाहकार में देखो कितने पैसे बचेंगे।",
+    "hinglish": "Price likho aur next allowance tak travel aur food ke paise side mein rakho. Purchase advisor mein dekho kitna bachega."
+  },
+  {
+    "id": "budget",
+    "title": "Managing an allowance",
+    "keywords": "budget pocket expenses spending trip allowance money kharcha बजट खर्च यात्रा",
+    "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/analyzing-budgets/",
+    "en": "List the expenses you expect before your next allowance. Reserve money for those first, then divide the remainder across the days left.",
+    "hi": "अगली पॉकेट मनी तक आने वाले खर्च लिखो। पहले उनके लिए पैसे अलग रखो। बची रकम को बाकी दिनों में बाँटो।",
+    "hinglish": "Next allowance tak ke kharche likho. Unke paise pehle alag rakho, phir baaki amount ko bache dinon mein divide karo."
+  }
+]
